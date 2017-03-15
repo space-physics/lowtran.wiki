@@ -61,3 +61,9 @@ Aerosol/haze parameters -- not used for now.
 Not used -- custom aerosol parameters
 
 #### Card 2D1, 2D2: not used
+
+## Card 3
+p.34 s.3.2.3
+
+Card 3 is sets the viewing geometry: height, zenith angle et al.
+Since for our horizontal path itype=1, in this case we specify ``H1``, ``RANGE`` and ignore H2 and ANGLE.
