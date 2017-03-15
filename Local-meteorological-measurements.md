@@ -11,7 +11,7 @@ Changes needed marked in **bold**
 
 *Card 2* settings are provisional as we iterate to desired accuracy
 
-* *ISEASN = 1 spring/summer   2 winter/fall*
+* **ISEASN = 1 spring/summer   2 winter/fall**
 * IHAZE=0 for now, could use 8 for worst case perhaps with VIS=...
 * IVULCN = 0  (volcanic dust is for stratosphere only)
 * ICLD=0 for now, no rain or clouds
