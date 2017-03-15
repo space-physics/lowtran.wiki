@@ -56,3 +56,8 @@ I would guess the API is like this because earlier versions of Lowtran might hav
 
 ### Card 2C3
 Aerosol/haze parameters -- not used for now.
+
+### Card 2D 
+Not used -- custom aerosol parameters
+
+#### Card 2D1, 2D2: not used
