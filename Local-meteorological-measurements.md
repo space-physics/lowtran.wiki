@@ -72,3 +72,7 @@ Since for our horizontal path itype=1, in this case we specify ``H1``, ``RANGE``
 * **RANGE needs to be added to API** (trivial)
 * R0=0. for default earth radius 
 
+### Card 3A1, 3B1, 3B2 NOT USED
+
+## Card 4
+Trivial change: set V1, V2, DV for our camera frequency range and desired resolution (finest resolution possible is 5 cm^-1)
