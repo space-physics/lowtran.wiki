@@ -1,12 +1,12 @@
 Methodology: Add first to ``reference/lowtran_driver.f``, test, then integrate to Python
 
-Changes needed:
+Changes needed marked in **bold**
 
-**Card 1**
+*Card 1*
 
+* *IM: ADD to API, can we just leave it set to 1 for Model=0 for simplicity?*
 * Model=0; itype=1; iemsct=0; imult=0
 * M1-M6: still set to 0 to use JCHAR from 2C.1
-* IM: ADD to API, can we just leave it set to 1 for Model=0 for simplicity?
 * IMULT=0; tbound=0; salb=0; noprt=0
 
 **Card 2** settings are provisional as we iterate to desired accuracy
