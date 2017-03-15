@@ -66,4 +66,7 @@ Not used -- custom aerosol parameters
 p.34 s.3.2.3
 
 Card 3 is sets the viewing geometry: height, zenith angle et al.
-Since for our horizontal path itype=1, in this case we specify ``H1``, ``RANGE`` and ignore H2 and ANGLE.
+Since for our horizontal path itype=1, in this case we specify ``H1``, ``RANGE`` and ignore H2, ANGLE and BETA.
+
+* H1 observer height (km) is already in API
+* **RANGE needs to be added to API** (trivial)
