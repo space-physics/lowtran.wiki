@@ -1,6 +1,7 @@
 Methodology: Add first to ``reference/lowtran_driver.f``, test, then integrate to Python
 
-Trivial Changes needed:
+Changes needed:
+
 **Card 1**
 
 * Model=0; itype=1; iemsct=0; imult=0
@@ -17,4 +18,5 @@ Trivial Changes needed:
 * IVSA=0; VIS=0.;  WSS=0.; WHH=0.; RAINRT=0.; GNDALT=0
 
 **Card 2A** clouds, not used   p.29 s.3.2.2.1
+
 **Card 2B** visibility in clouds, not used p.30
