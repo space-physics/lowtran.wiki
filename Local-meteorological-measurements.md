@@ -27,20 +27,27 @@ visibility in clouds, not used p.30
 ## Card 2C
 is a fundamental part of this MODEL=0 scenario.
 Every parameter here needs to be added to the ``lowtran7.f`` API
-ML and Card 2C1 interact. I would suppose we need more than 1 layer, maybe 2 or 3?
+ML and Card 2C1 interact. 
 
-* ML=??? ADD to API (Number of atmospheric levels, we are using horizontal path)
+I would like to start by having one or two layers, using real altitudes in case of unknown interaction with other parts of Lowtran.
+
+* ML=2  ADD to API (Number of atmospheric levels, we are using horizontal path)
 * IRD1=1 ADD to API--use Card 2C2 (where we input our meteorological measurements)
 * IRD2=0 Don't use Card 2C3 for now.
 
 ## Card 2C1
 we use this card per p.42 s.3.3.2
-I would suppose that we need to define two or three lasyer
+I would suppose that we need to define at least one or two layers
+The semicolon separators indicate that we are using multiple 2C1 cards (for API, pass in as array?)
 
-* ZMDL     ALTITUDE OF LAYER (KM)
-* P        PRESSURE AT LAYER
-* T        TEMPERATURE
-* WMOL     READ, INTERPRETED AND MOVED INTO LAYER VARIABLES
+* ZMDL=30;50   layer altitude (kilometers)
+* P=p1;p2 (p1 & p2 are from local measurements) layer pressure
+* T=t1;t2 (t1 & t2 are from local measurements) layer temperature
+
+Now we specify species. For this work, the most important are initially thought to be H20 and C02.
+see Lowtran Manual p. 31 and Table 11A on p. 32
+
+* WMOL     array, length 8 (??)
 * WH       WATER VAPOR
 * WCO2     CO2
 * WO       OZONE
