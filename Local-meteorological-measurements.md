@@ -76,3 +76,9 @@ Since for our horizontal path itype=1, in this case we specify ``H1``, ``RANGE``
 
 ## Card 4
 Trivial change: set V1, V2, DV for our camera frequency range and desired resolution (finest resolution possible is 5 cm^-1)
+
+## Card 5
+IRPT=0 
+
+I think initially that we will always leave IRPT=0 and just resend all the parameters since we have a small simulation.
+Even if we had a big simulation, it may be that 25 years after Lowtran7 was written, PCs are so much faster that we can avoid the complications and bug-invoking dangers of partially reusing computations.
