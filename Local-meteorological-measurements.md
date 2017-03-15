@@ -27,10 +27,23 @@ visibility in clouds, not used p.30
 ## Card 2C
 is a fundamental part of this MODEL=0 scenario.
 Every parameter here needs to be added to the ``lowtran7.f`` API
+ML and Card 2C1 interact. I would suppose we need more than 1 layer, maybe 2 or 3?
 
-* ML=1   ADD to API (Number of atmospheric levels, we are using horizontal path)
+* ML=??? ADD to API (Number of atmospheric levels, we are using horizontal path)
 * IRD1=1 ADD to API--use Card 2C2 (where we input our meteorological measurements)
 * IRD2=0 Don't use Card 2C3 for now.
+
+## Card 2C1
+we use this card per p.42 s.3.3.2
+I would suppose that we need to define two or three lasyer
+
+* ZMDL     ALTITUDE OF LAYER (KM)
+* P        PRESSURE AT LAYER
+* T        TEMPERATURE
+* WMOL     READ, INTERPRETED AND MOVED INTO LAYER VARIABLES
+* WH       WATER VAPOR
+* WCO2     CO2
+* WO       OZONE
 
 ### Card 2C3
 Aerosol/haze parameters -- not used for now.
