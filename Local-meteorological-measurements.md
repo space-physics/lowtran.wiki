@@ -4,7 +4,7 @@ Changes needed marked in **bold**, that is, add them to the Python API in ``lowt
 
 ## Card 1
 
-* **IM: ADD to API, perhaps leave it set to 1 for Model=0 for simplicity?**
+* **IM=1 (add to API)** as per p.42 s.3.3.2 of manual
 * Model=0; itype=1; iemsct=0; imult=0
 * M1-M6: still set to 0 to use JCHAR from 2C.1
 * IMULT=0; tbound=0; salb=0; noprt=0
@@ -26,23 +26,22 @@ visibility in clouds, not used p.30
 
 ## Card 2C
 is a fundamental part of this MODEL=0 scenario.
-Every parameter here needs to be added to the ``lowtran7.f`` API
 ML and Card 2C1 interact. 
 
 I would like to start by having one or two layers, using real altitudes in case of unknown interaction with other parts of Lowtran.
 
-* ML=2  ADD to API (Number of atmospheric levels, we are using horizontal path)
-* IRD1=1 ADD to API--use Card 2C2 (where we input our meteorological measurements)
+* **ML=1  (add to API)** (p.42 s.3.3.2 ML=1 since we are using horizontal path)
+* **IRD1=1 (add to API)**--use Card 2C2 (where we input our meteorological measurements)
 * IRD2=0 Don't use Card 2C3 for now.
 
 ## Card 2C1
-we use this card per p.42 s.3.3.2
-I would suppose that we need to define at least one or two layers
-The semicolon separators indicate that we are using multiple 2C1 cards (for API, pass in as array?)
+we use this card per p.42 s.3.3.2, and ML=1 so only one layer.
+For simulating observations at distinct heights, run Lowtran simulation multiple times from Python.
+Build array of results in Python for plotting & saving.
 
-* ZMDL=30;50   layer altitude (kilometers)
-* P=p1;p2 (p1 & p2 are from local measurements) layer pressure
-* T=t1;t2 (t1 & t2 are from local measurements) layer temperature
+* ZMDL=0.05   layer altitude (kilometers)
+* P= (from local measurements) layer pressure
+* T= (from local measurements) layer temperature
 
 Now we specify species. For this work, the most important are initially thought to be H20, C02 and O3.
 see Lowtran Manual p. 31 and Table 11A on p. 32.
