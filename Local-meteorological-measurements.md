@@ -44,8 +44,10 @@ The semicolon separators indicate that we are using multiple 2C1 cards (for API,
 * P=p1;p2 (p1 & p2 are from local measurements) layer pressure
 * T=t1;t2 (t1 & t2 are from local measurements) layer temperature
 
-Now we specify species. For this work, the most important are initially thought to be H20 and C02.
-see Lowtran Manual p. 31 and Table 11A on p. 32
+Now we specify species. For this work, the most important are initially thought to be H20, C02 and O3.
+see Lowtran Manual p. 31 and Table 11A on p. 32.
+It appears that these important 3 have their own variables, and the other 8 of 11 species are passed as an array.
+I would guess the API is like this because earlier versions of Lowtran might have started with only the most important 3 or 4 species, but that's just a guess.
 
 * WMOL     array, length 8 (??)
 * WH       WATER VAPOR
