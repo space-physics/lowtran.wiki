@@ -1,10 +1,10 @@
 Methodology: Add first to ``reference/lowtran_driver.f``, test, then integrate to Python
 
-Changes needed marked in **bold**, that is, add them to the Python API in ``lowtran.f`` instead of set as constants in ``lowtran.f`` as I previously did as a temporary measure.
+Changes needed marked in **bold**, that is, add them to the Python API in ``lowtran7.f`` instead of set as constants in ``lowtran7.f`` as I previously did as a temporary measure.
 
 ## Card 1
 
-* **IM: ADD to API, can we just leave it set to 1 for Model=0 for simplicity?**
+* **IM: ADD to API, perhaps leave it set to 1 for Model=0 for simplicity?**
 * Model=0; itype=1; iemsct=0; imult=0
 * M1-M6: still set to 0 to use JCHAR from 2C.1
 * IMULT=0; tbound=0; salb=0; noprt=0
@@ -25,4 +25,12 @@ clouds, not used   p.29 s.3.2.2.1
 visibility in clouds, not used p.30
 
 ## Card 2C
-is a fundamental part of this MODEL=0 scenario
+is a fundamental part of this MODEL=0 scenario.
+Every parameter here needs to be added to the ``lowtran7.f`` API
+
+* ML=1   ADD to API (Number of atmospheric levels, we are using horizontal path)
+* IRD1=1 ADD to API--use Card 2C2 (where we input our meteorological measurements)
+* IRD2=0 Don't use Card 2C3 for now.
+
+### Card 2C3
+Aerosol/haze parameters -- not used for now.
