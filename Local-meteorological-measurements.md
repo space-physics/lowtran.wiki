@@ -1,6 +1,6 @@
 Methodology: Add first to ``reference/lowtran_driver.f``, test, then integrate to Python
 
-Changes needed marked in **bold**
+Changes needed marked in **bold**, that is, add them to the Python API in ``lowtran.f`` instead of set as constants in ``lowtran.f`` as I previously did as a temporary measure.
 
 *Card 1*
 
