@@ -1,10 +1,8 @@
 Methodology: Add first to ``reference/lowtran_driver.f``, test, then integrate to Python
 
-Changes needed marked in **bold**, that is, add them to the Python API in ``lowtran7.f`` instead of set as constants in ``lowtran7.f`` as I previously did as a temporary measure.
-
 ## Card 1
 
-* **IM=1 (add to API)** as per p.42 s.3.3.2 of manual
+* IM=1 as per p.42 s.3.3.2 of manual
 * Model=0; itype=1; iemsct=0; imult=0
 * M1-M6: still set to 0 to use JCHAR from 2C.1
 * IMULT=0; tbound=0; salb=0; noprt=0
