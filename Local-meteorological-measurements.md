@@ -27,8 +27,8 @@ is a fundamental part of this MODEL=0 scenario.
 
 I would like to start by having one or two layers, using real altitudes in case of unknown interaction with other parts of Lowtran.
 
-* **ML=1  (add to API)** (p.42 s.3.3.2 ML=1 since we are using horizontal path)
-* **IRD1=1 (add to API)**--use Card 2C2 (where we input our meteorological measurements)
+* ML=1  (p.42 s.3.3.2 ML=1 since we are using horizontal path)
+* IRD1=1  use Card 2C2 (where we input our meteorological measurements)
 * IRD2=0 Don't use Card 2C3 for now.
 
 ## Card 2C1
