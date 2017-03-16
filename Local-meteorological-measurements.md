@@ -65,7 +65,7 @@ Card 3 is sets the viewing geometry: height, zenith angle et al.
 Since for our horizontal path itype=1, in this case we specify ``H1``, ``RANGE`` and ignore H2, ANGLE, BETA and LEN.
 
 * H1 observer height (km) is already in API
-* **RANGE needs to be added to API** (trivial)
+* RANGE=H1 (set yourself in driving program) 
 * R0=0. for default earth radius 
 
 ### Card 3A1, 3B1, 3B2 NOT USED
