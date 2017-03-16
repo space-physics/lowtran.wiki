@@ -8,9 +8,8 @@ Methodology: Add first to ``reference/lowtran_driver.f``, test, then integrate t
 * IMULT=0; tbound=0; salb=0; noprt=0
 
 ## Card 2
-settings are provisional as we iterate to desired accuracy
 
-* **ISEASN = 1 spring/summer   2 winter/fall**
+* ISEASN = 1 spring/summer   2 winter/fall   default of 0 for this type redirects to 1 spring/summer
 * IHAZE=0 for now, could use 8 for worst case perhaps with VIS=...
 * IVULCN = 0  (volcanic dust is for stratosphere only)
 * ICLD=0 for now, no rain or clouds
@@ -24,7 +23,7 @@ visibility in clouds, not used p.30
 
 ## Card 2C
 is a fundamental part of this MODEL=0 scenario.
-ML and Card 2C1 interact. 
+`ML` and Card 2C1 interact. 
 
 I would like to start by having one or two layers, using real altitudes in case of unknown interaction with other parts of Lowtran.
 
