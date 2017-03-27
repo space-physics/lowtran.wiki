@@ -1,4 +1,5 @@
 ### Card 1
+* MODEL = 2 or 3 (midlatitude summer or winter)  (p.21 3.2.1)
 * IEMSCT = 3
 * ITYPE = 3 (slant path) 
 
