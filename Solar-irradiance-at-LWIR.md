@@ -1,11 +1,11 @@
 ### Card 1
 * MODEL = 2 or 3 (midlatitude summer or winter)  (p.21 3.2.1)
 * IEMSCT = 3
-* ITYPE = 3 (slant path) 
+* ITYPE = 3 (slant path to space) 
 
 ## CARD 3 
 * H1 = 0.05
-* ANGLE = 600 (apparent solar zenith angle at H1)
+* ANGLE = apparent solar zenith angle at H1
 * IDAY = day of the year 
 
 The spectral output consists of the transmitted solar irradiance and the Incident solar
